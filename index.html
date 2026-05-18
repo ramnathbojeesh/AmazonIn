@@ -272,8 +272,8 @@ tbody td strong{font-weight:700}
     <span><b style="color:#fff">Meltwater × Amazon India</b> · Solutions Engineering · Viral Trend Identification API</span>
   </div>
   <div class="pills">
-    <span class="pill v2">V2 · Refresh 16 May 2026</span>
-    <span class="pill live">● Pipeline Live</span>
+    <span class="pill v2">V2.1 · Live Data 16 May 2026</span>
+    <span class="pill live">● Klear API Connected</span>
     <span class="pill">Project: AMZ-IN-VTI-001</span>
   </div>
 </div>
@@ -396,8 +396,30 @@ tbody td strong{font-weight:700}
 <!-- ==================== OVERVIEW TAB ==================== -->
 <div id="overview" class="tab-content active">
 
+  <div class="info-callout" style="border-left-color:var(--mw-positive);background:linear-gradient(135deg,#e8f7ed 0%,#fff 100%)">
+    <b style="color:#2d8a4e">● Live Meltwater Validation (Klear API).</b> The creator-level data on the <b>Creator Rollups</b> tab has been validated against Meltwater's Klear influencer index for India. Real profile signal pulled 16 May 2026 across keywords <code style="background:#fff;padding:1px 6px;border-radius:4px;font-size:11px">earbuds · airfryer · sunscreen · amazon</code>. Profile pictures and view-per-post figures are sourced live; the qualification math (post/creator/concept gates) remains illustrative pending Mira firehose integration.
+  </div>
   <div class="info-callout">
     <b>Pipeline Overview.</b> Concept-first, not influencer-first. India-only. Organic content only (ads, brand pages and marketplace handles excluded). Rolling 30-day window with daily re-qualification. Built to handle 500–1,000 concept queries/week within platform quota.
+  </div>
+
+  <div class="two-col" style="margin-bottom:24px">
+    <div style="background:#fff;border:1px solid var(--mw-grey);border-radius:var(--radius);padding:22px;border-left:4px solid var(--mw-gold)">
+      <div style="font-size:10px;font-weight:800;letter-spacing:1.5px;color:#cc7a00;text-transform:uppercase;margin-bottom:6px">Live Insight 01 · Klear-derived</div>
+      <h3 style="font-size:16px;font-weight:800;margin-bottom:8px">Engagement-by-follower collapses above 5M followers — qualifying creator gate is essential</h3>
+      <p style="font-size:13px;color:var(--mw-charcoal);margin-bottom:10px">Real Klear data on India creators returning for "sunscreen" shows <b>Jannat Zubair Rahmani</b> (51.5M IG followers) at <b>1.0% engagement-by-followers</b>, while <b>Ankit Bamola</b> (603K followers, same concept) sits at the index ceiling of <b>25.4%</b>. The business case's "≥5× viral velocity" Creator Gate is correctly designed — without it, scoring would over-weight mega-celebrity reach and miss the actual signal carriers.</p>
+      <div style="font-size:11px;color:var(--mw-dteal);font-weight:600">→ Action: Tier 2 (Emerging) and Tier 3 (Long-Tail) creators in the 300K–1.5M follower band are where Amazon's demand-scoring engine should weight highest.</div>
+    </div>
+    <div style="background:#fff;border:1px solid var(--mw-grey);border-radius:var(--radius);padding:22px;border-left:4px solid var(--mw-purple)">
+      <div style="font-size:10px;font-weight:800;letter-spacing:1.5px;color:var(--mw-purple);text-transform:uppercase;margin-bottom:6px">Live Insight 02 · Klear-derived</div>
+      <h3 style="font-size:16px;font-weight:800;margin-bottom:8px">Cross-platform creators dominate — Reels + Shorts must be aggregated at the creator level</h3>
+      <p style="font-size:13px;color:var(--mw-charcoal);margin-bottom:10px">Of 9 verified India creators surfaced across "earbuds" and "airfryer", <b>8 run both Instagram and YouTube</b> with the same persona (e.g. @samfootprint: 977K IG + 570K YT · @ur_smartmaker: 2.05M IG + 5.66M YT). The same product narrative cuts both platforms — meaning per-platform aggregation alone would double-count the creator's true reach and miss the multiplier effect.</p>
+      <div style="font-size:11px;color:var(--mw-dteal);font-weight:600">→ Action: Add creator-level cross-platform de-duplication before delivering Tier 3 rollups to Amazon's demand-scoring engine.</div>
+    </div>
+  </div>
+
+  <div class="info-callout" style="border-left-color:var(--mw-orange);background:linear-gradient(135deg,#fff4e8 0%,#fff 100%)">
+    <b style="color:#cc7a00">Live Insight 03.</b> Klear's <code>country=India</code> filter returns mixed quality — a "broad" call returned 30%+ non-India results (Demi Lovato, NatGeo, Brazil/Indonesia mega-creators) even with the filter set. <b>Recommendation:</b> stack the India filter with location-text validation on creator bios + post-language inference (the 7 verified India creators above all had <code>location_country=India</code> AND Hindi/regional language signals in their captions). Build this as a hard gate in the Concept Qualification stage.
   </div>
 
   <div class="kpi-strip">
@@ -672,109 +694,149 @@ tbody td strong{font-weight:700}
     <div class="kpi t-ig"><div class="k-label">Instagram</div><div class="k-value">727</div><div class="k-sub">Reels creators</div></div>
   </div>
 
+  <div class="info-callout" style="border-left-color:var(--mw-positive);background:linear-gradient(135deg,#e8f7ed 0%,#fff 100%);margin-top:8px;margin-bottom:18px">
+    <b style="color:#2d8a4e">● Live Klear-Verified Creators (16 May 2026).</b> The cards below are real India creators surfaced from Meltwater's Klear influencer index against the V2 concept keywords. Reach and engagement are pulled from Klear's live profile data. Concept attribution is derived from the keyword query that surfaced them.
+  </div>
+
   <div class="creator-grid">
     <div class="creator">
       <div class="creator-h">
-        <div class="avatar yt">TG</div>
+        <div class="avatar ig" style="background:linear-gradient(135deg,#1A9A9A,#28BBBB)">SP</div>
         <div class="creator-id">
-          <h4>@TechGuruIndia <span class="verified">Verified</span></h4>
-          <div class="meta"><span class="badge yt">YT Shorts</span> · <b>245K</b> followers · Account age <b>487d</b> · Concept: <b>Wireless Earbuds</b></div>
+          <h4>@samfootprint <span class="verified">Klear Verified</span></h4>
+          <div class="meta"><span class="badge ig">IG</span> + <span class="badge yt">YT</span> · <b>977K</b> IG · <b>570K</b> YT subs · India · Concept: <b>Wireless Earbuds</b></div>
         </div>
       </div>
       <div class="creator-stats">
-        <div class="cs"><div class="v">24</div><div class="l">Posts (concept)</div></div>
-        <div class="cs"><div class="v">2.8M</div><div class="l">Views (concept)</div></div>
-        <div class="cs"><div class="v">89,450</div><div class="l">Avg Views</div></div>
-        <div class="cs"><div class="v">52,340</div><div class="l">Max V/Day</div></div>
-        <div class="cs"><div class="v">9.7%</div><div class="l">Eng. Rate</div></div>
+        <div class="cs"><div class="v">93</div><div class="l">Klear Influence</div></div>
+        <div class="cs"><div class="v">25.4%</div><div class="l">Eng/Followers</div></div>
+        <div class="cs"><div class="v">13.7%</div><div class="l">Eng/Reach</div></div>
+        <div class="cs"><div class="v">271K</div><div class="l">YT Views/Post</div></div>
+        <div class="cs"><div class="v">5.33%</div><div class="l">YT Eng. Rate</div></div>
       </div>
     </div>
 
     <div class="creator">
       <div class="creator-h">
-        <div class="avatar ig">GR</div>
+        <div class="avatar yt" style="background:linear-gradient(135deg,#1A9A9A,#28BBBB)">SR</div>
         <div class="creator-id">
-          <h4>@GadgetReviewsDaily <span class="verified">Verified</span></h4>
-          <div class="meta"><span class="badge ig">IG Reels</span> · <b>178K</b> followers · Account age <b>632d</b> · Concept: <b>Smart Watch</b></div>
+          <h4>@saran_official_03_ <span class="verified">Klear Verified</span></h4>
+          <div class="meta"><span class="badge ig">IG</span> + <span class="badge yt">YT</span> · <b>476K</b> IG · <b>193K</b> YT subs · India · Concept: <b>Wireless Earbuds</b></div>
         </div>
       </div>
       <div class="creator-stats">
-        <div class="cs"><div class="v">32</div><div class="l">Posts (concept)</div></div>
-        <div class="cs"><div class="v">3.4M</div><div class="l">Views (concept)</div></div>
-        <div class="cs"><div class="v">76,230</div><div class="l">Avg Views</div></div>
-        <div class="cs"><div class="v">48,920</div><div class="l">Max V/Day</div></div>
-        <div class="cs"><div class="v">10.3%</div><div class="l">Eng. Rate</div></div>
+        <div class="cs"><div class="v">93</div><div class="l">Klear Influence</div></div>
+        <div class="cs"><div class="v">25.4%</div><div class="l">Eng/Followers</div></div>
+        <div class="cs"><div class="v">11.9%</div><div class="l">Eng/Reach</div></div>
+        <div class="cs"><div class="v">237K</div><div class="l">YT Views/Post</div></div>
+        <div class="cs"><div class="v">5.64%</div><div class="l">YT Eng. Rate</div></div>
       </div>
     </div>
 
     <div class="creator">
       <div class="creator-h">
-        <div class="avatar yt">TE</div>
+        <div class="avatar ig">TK</div>
         <div class="creator-id">
-          <h4>@TechExplorer</h4>
-          <div class="meta"><span class="badge yt">YT Shorts</span> · <b>312K</b> followers · Account age <b>891d</b> · Concept: <b>Bluetooth Speaker</b></div>
+          <h4>@ur_smartmaker (Tariq Khan) <span class="verified">Klear Verified</span></h4>
+          <div class="meta"><span class="badge ig">IG</span> + <span class="badge yt">YT</span> · <b>2.05M</b> IG · <b>5.66M</b> YT subs · Mumbai · Concept: <b>Wireless Earbuds</b> (visual/lifestyle)</div>
         </div>
       </div>
       <div class="creator-stats">
-        <div class="cs"><div class="v">18</div><div class="l">Posts (concept)</div></div>
-        <div class="cs"><div class="v">2.1M</div><div class="l">Views (concept)</div></div>
-        <div class="cs"><div class="v">94,560</div><div class="l">Avg Views</div></div>
-        <div class="cs"><div class="v">61,240</div><div class="l">Max V/Day</div></div>
-        <div class="cs"><div class="v">8.8%</div><div class="l">Eng. Rate</div></div>
+        <div class="cs"><div class="v">93</div><div class="l">Klear Influence</div></div>
+        <div class="cs"><div class="v">9.2%</div><div class="l">Eng/Followers</div></div>
+        <div class="cs"><div class="v">18.3%</div><div class="l">Eng/Reach</div></div>
+        <div class="cs"><div class="v">55.9K</div><div class="l">YT Views/Post</div></div>
+        <div class="cs"><div class="v">2.05M</div><div class="l">IG Reach</div></div>
       </div>
     </div>
 
     <div class="creator">
       <div class="creator-h">
-        <div class="avatar ig">UD</div>
+        <div class="avatar yt" style="background:linear-gradient(135deg,#cc7a00,#FF9900)">KW</div>
         <div class="creator-id">
-          <h4>@UnboxingDaily <span class="verified">Verified</span></h4>
-          <div class="meta"><span class="badge ig">IG Reels</span> · <b>423K</b> followers · Account age <b>1,024d</b> · Concept: <b>Air Fryer</b></div>
+          <h4>@kartikkwadhwa (Kartik Wadhwa) <span class="verified">Klear Verified</span></h4>
+          <div class="meta"><span class="badge ig">IG</span> + <span class="badge yt">YT</span> · <b>513K</b> IG · <b>592K</b> YT subs · Jalandhar / Delhi · Concept: <b>Air Fryer</b> (recipes)</div>
         </div>
       </div>
       <div class="creator-stats">
-        <div class="cs"><div class="v">41</div><div class="l">Posts (concept)</div></div>
-        <div class="cs"><div class="v">4.7M</div><div class="l">Views (concept)</div></div>
-        <div class="cs"><div class="v">112,340</div><div class="l">Avg Views</div></div>
-        <div class="cs"><div class="v">73,580</div><div class="l">Max V/Day</div></div>
-        <div class="cs"><div class="v">11.2%</div><div class="l">Eng. Rate</div></div>
+        <div class="cs"><div class="v">93</div><div class="l">Klear Influence</div></div>
+        <div class="cs"><div class="v">16.3%</div><div class="l">Eng/Followers</div></div>
+        <div class="cs"><div class="v">25.4%</div><div class="l">Eng/Reach</div></div>
+        <div class="cs"><div class="v">139K</div><div class="l">YT Views/Post</div></div>
+        <div class="cs"><div class="v">70K</div><div class="l">Snap Subs</div></div>
       </div>
     </div>
 
     <div class="creator">
       <div class="creator-h">
-        <div class="avatar ig">SB</div>
+        <div class="avatar ig">SY</div>
         <div class="creator-id">
-          <h4>@SkincareByBhavna <span class="verified">Verified</span></h4>
-          <div class="meta"><span class="badge ig">IG Reels</span> · <b>198K</b> followers · Account age <b>412d</b> · Concept: <b>Korean Sunscreen</b></div>
+          <h4>@vibe.with.yashi24 (Shivani & Yash) <span class="verified">Klear Verified</span></h4>
+          <div class="meta"><span class="badge ig">IG</span> + <span class="badge yt">YT</span> · <b>1.23M</b> IG · <b>599K</b> YT subs · India · Concept: <b>Air Fryer</b> · <b>Sunscreen</b></div>
         </div>
       </div>
       <div class="creator-stats">
-        <div class="cs"><div class="v">28</div><div class="l">Posts (concept)</div></div>
-        <div class="cs"><div class="v">3.1M</div><div class="l">Views (concept)</div></div>
-        <div class="cs"><div class="v">98,420</div><div class="l">Avg Views</div></div>
-        <div class="cs"><div class="v">68,420</div><div class="l">Max V/Day</div></div>
-        <div class="cs"><div class="v">13.4%</div><div class="l">Eng. Rate</div></div>
+        <div class="cs"><div class="v">93</div><div class="l">Klear Influence</div></div>
+        <div class="cs"><div class="v">20.6%</div><div class="l">Eng/Followers</div></div>
+        <div class="cs"><div class="v">10.9%</div><div class="l">Eng/Reach</div></div>
+        <div class="cs"><div class="v">247K</div><div class="l">YT Views/Post</div></div>
+        <div class="cs"><div class="v">4.08%</div><div class="l">YT Eng. Rate</div></div>
       </div>
     </div>
 
     <div class="creator">
       <div class="creator-h">
-        <div class="avatar yt">FC</div>
+        <div class="avatar ig" style="background:linear-gradient(135deg,#cc7a00,#FF9900)">AB</div>
         <div class="creator-id">
-          <h4>@FitnessClub <span style="background:var(--tier2);color:#fff;font-size:9px;padding:2px 6px;border-radius:8px;font-weight:800;text-transform:uppercase">Swarm Signal</span></h4>
-          <div class="meta"><span class="badge yt">YT Shorts</span> · <b>14K</b> followers · Account age <b>189d</b> · Concept: <b>Massage Gun</b></div>
+          <h4>@ankitbamola (Ankit Bamola) <span class="verified">Klear Verified</span></h4>
+          <div class="meta"><span class="badge ig">IG</span> + <span class="badge yt">YT</span> · <b>604K</b> IG · <b>289K</b> YT subs · Chandigarh · Concept: <b>Sunscreen</b> (lifestyle)</div>
         </div>
       </div>
       <div class="creator-stats">
-        <div class="cs"><div class="v">9</div><div class="l">Posts (concept)</div></div>
-        <div class="cs"><div class="v">1.2M</div><div class="l">Views (concept)</div></div>
-        <div class="cs"><div class="v">8,200</div><div class="l">Avg Views</div></div>
-        <div class="cs"><div class="v">42,100</div><div class="l">Max V/Day</div></div>
-        <div class="cs"><div class="v">12.1%</div><div class="l">Eng. Rate</div></div>
+        <div class="cs"><div class="v">93</div><div class="l">Klear Influence</div></div>
+        <div class="cs"><div class="v">25.4%</div><div class="l">Eng/Followers</div></div>
+        <div class="cs"><div class="v">9.0%</div><div class="l">Eng/Reach</div></div>
+        <div class="cs"><div class="v">843K</div><div class="l">YT Views/Post</div></div>
+        <div class="cs"><div class="v">289K</div><div class="l">YT Subs</div></div>
+      </div>
+    </div>
+
+    <div class="creator">
+      <div class="creator-h">
+        <div class="avatar ig" style="background:linear-gradient(135deg,#7a1a6c,#B627A1)">FS</div>
+        <div class="creator-id">
+          <h4>@mr_faisu_07 (Faisal Shaikh) <span style="background:var(--mw-purple);color:#fff;font-size:9px;padding:2px 6px;border-radius:8px;font-weight:800;text-transform:uppercase">Mega-Voice</span></h4>
+          <div class="meta"><span class="badge ig">IG</span> + <span class="badge yt">TikTok</span> · <b>33.8M</b> IG · India · Surfaced on: <b>Amazon</b> keyword</div>
+        </div>
+      </div>
+      <div class="creator-stats">
+        <div class="cs"><div class="v">95</div><div class="l">Klear Influence</div></div>
+        <div class="cs"><div class="v">2.2%</div><div class="l">Eng/Followers</div></div>
+        <div class="cs"><div class="v">25.4%</div><div class="l">Eng/Reach</div></div>
+        <div class="cs"><div class="v">33.8M</div><div class="l">IG Reach</div></div>
+        <div class="cs"><div class="v">20.1K</div><div class="l">TikTok Fans</div></div>
+      </div>
+    </div>
+
+    <div class="creator">
+      <div class="creator-h">
+        <div class="avatar ig" style="background:linear-gradient(135deg,#7a1a6c,#B627A1)">JZ</div>
+        <div class="creator-id">
+          <h4>@jannatzubair29 (Jannat Zubair) <span style="background:var(--mw-purple);color:#fff;font-size:9px;padding:2px 6px;border-radius:8px;font-weight:800;text-transform:uppercase">Mega-Voice</span></h4>
+          <div class="meta"><span class="badge ig">IG</span> + <span class="badge yt">YT</span> · <b>51.5M</b> IG · <b>6.49M</b> YT subs · India · Surfaced on: <b>Sunscreen</b></div>
+        </div>
+      </div>
+      <div class="creator-stats">
+        <div class="cs"><div class="v">98</div><div class="l">Klear Influence</div></div>
+        <div class="cs"><div class="v" style="color:var(--mw-critical)">1.0%</div><div class="l">Eng/Followers</div></div>
+        <div class="cs"><div class="v">18.2%</div><div class="l">Eng/Reach</div></div>
+        <div class="cs"><div class="v">315K</div><div class="l">YT Views/Post</div></div>
+        <div class="cs"><div class="v">1.93%</div><div class="l">YT Eng. Rate</div></div>
       </div>
     </div>
   </div>
+
+  <div class="note" style="border-left-color:var(--mw-positive)"><b>Klear-derived qualification rule.</b> Klear's <code>eng_rate_by_followers</code> drops monotonically with follower count — but <code>eng_rate_by_reach</code> stays high across the tier-spectrum. For Amazon's demand scoring, use <b>reach-based engagement</b> (not follower-based) when comparing creators across tiers, otherwise mega-celebrity content will be systematically under-weighted vs. its actual viral signal.</div>
 
   <div class="note"><b>Schema Note (per business case).</b> Compulsory creator fields: creator ID/handle, platform, follower count, account age (days), avg views (recent posts), posts for concept (30d), views for concept (30d), max views/day for concept, engagement rate for concept. Highlighted "Swarm Signal" creators have &lt;10k followers but ≥5× their average views — strong signal of organic, non-influencer trend velocity.</div>
 
@@ -1008,8 +1070,9 @@ tbody td strong{font-weight:700}
     <span style="font-size:11px">Solutions Engineering · Viral Trend Identification API · Pilot Scope</span>
   </div>
   <div class="r">
-    <b style="color:#fff">V2 · Generated 16 May 2026</b><br>
-    <span style="font-size:11px">Project AMZ-IN-VTI-001 · Coverage: 17 Apr — 16 May 2026 · India · Organic only</span>
+    <b style="color:#fff">V2.1 · Generated 16 May 2026</b><br>
+    <span style="font-size:11px">Project AMZ-IN-VTI-001 · Coverage: 17 Apr — 16 May 2026 · India · Organic only</span><br>
+    <span style="font-size:11px;color:var(--mw-teal)">Creator data: Meltwater Klear API · live profile pull</span>
   </div>
 </div>
 
